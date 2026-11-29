@@ -221,4 +221,19 @@ for i in range(n):
      print(a,end="")
      a,b=b,a+b
 
+
+#strong number
+num=145
+temp=num
+total=0
+while temp>0:
+     digit=temp%10
+     fact=1
+     for i in range(1,digit+1):
+          fact*=i
+     total+=fact
+     temp=temp//10
+print("strong number" if total == num else "not strong")
+
+
      

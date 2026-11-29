@@ -20,3 +20,24 @@ while temp>0:
     total+=digit**digits
     temp=temp//10
 print("armstrong" if total==num else "not armstrong")
+
+
+
+#remove duplicates in an array
+
+arr=[1,4,5,3,5,6,3,6,5]
+result=[]
+for num in arr:
+    if num not in result:
+        result.append(num)
+print(result)
+
+
+for num in range(2,101):
+    prime=True
+    for i in range(2,num):
+        if num%i==0:
+            prime=False
+            break
+    if prime:
+            print(num,end="")
