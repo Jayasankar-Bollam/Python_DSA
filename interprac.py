@@ -41,3 +41,6 @@ for num in range(2,101):
             break
     if prime:
             print(num,end="")
+
+            
+
