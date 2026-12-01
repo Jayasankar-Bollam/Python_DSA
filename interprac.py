@@ -44,3 +44,9 @@ for num in range(2,101):
 
             
 
+arr=[1,4,5,3,5,6,3,6,5]
+result=[]
+for num in arr:
+    if num not in result:
+        result.append(num)
+print(result)
