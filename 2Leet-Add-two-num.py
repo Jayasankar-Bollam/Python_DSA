@@ -50,7 +50,7 @@ class Solution:
             carry = total // 10          # 1 if total >= 10, else 0
             digit = total % 10           # the digit to store
 
-            curr.next = ListNode(digit)  # add new node to the answer
+            curr.next = ListNode(digit) # add new node to the answer
             curr = curr.next
 
             # Move forward only if the list still has nodes
