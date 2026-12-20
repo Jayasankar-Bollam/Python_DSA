@@ -14,4 +14,4 @@ def solve():
                 group.append(strs[j])
                 used[j] = True
         result.append(group)
-    print(result)
+    print(result)   
